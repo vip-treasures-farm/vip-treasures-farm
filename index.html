@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIP Treasures Farm</title>
+<style>
+body{margin:0;font-family:Arial;background:#fdfaf3;text-align:center;color:#222}
+header{background:#1a3c2a;color:#fff;padding:60px 20px 70px}
+header h1{font-size:38px;margin:0}
+header h1 span{color:#f5c518}
+header p{font-size:18px;opacity:.9}
+.btn{display:inline-block;background:#f5c518;color:#111;padding:15px 35px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:20px;font-size:18px}
+.langbar{position:fixed;top:10px;left:10px;right:10px;z-index:99;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.langbar button{background:#fff;border:1px solid #ddd;padding:7px 10px;border-radius:20px;font-weight:bold;cursor:pointer}
+.langbar button.active{background:#1a3c2a;color:#fff}
+section{padding:40px 15px;max-width:1000px;margin:auto}
+h2{font-size:28px;color:#1a3c2a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;text-align:right}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,.08);padding-bottom:20px}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card h3{font-size:21px;margin:15px 15px 5px}
+.card p{color:#666;margin:0 15px}
+.price{font-size:22px;font-weight:bold;color:#1a3c2a;margin:12px 15px}
+.order{display:inline-block;background:#25D366;color:#fff;padding:10px 28px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:5px}
+.about{background:#1a3c2a;color:#fff;border-radius:20px;padding:40px 25px}
+.about h2{color:#f5c518}
+.about p{line-height:1.9;font-size:17px}
+.review{background:#fff;border-radius:14px;padding:20px;margin:12px 0;box-shadow:0 3px 10px rgba(0,0,0,.06);text-align:right}
+footer{background:#111;color:#fff;padding:25px 15px;font-size:14px}
+.float{position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="langbar" id="langbar"></div>
+
+<header>
+<h1>🌿 VIP <span>Treasures Farm</span></h1>
+<p data-i18n="subtitle">مزرعة كنوز - منتجات طبيعية 100% من المزرعة لباب بيتك</p>
+<a class="btn" href="https://wa.me/601160809519" data-i18n="orderNowTop">اطلب الآن واتساب</a>
+</header>
+
+<section><h2 data-i18n="why">⭐ لماذا نحن؟</h2>
+<div class="grid">
+<div class="card" style="padding:25px;text-align:center"><div style="font-size:55px">🍯</div><h3 data-i18n="natural">طبيعي 100%</h3><p data-i18n="naturalDesc">بدون إضافات</p></div>
+<div class="card" style="padding:25px;text-align:center"><div style="font-size:55px">🚚</div><h3 data-i18n="fast">توصيل سريع</h3><p data-i18n="fastDesc">كوالالمبور وكل ماليزيا</p></div>
+<div class="card" style="padding:25px;text-align:center"><div style="font-size:55px">💎</div><h3 data-i18n="vip">جودة VIP</h3><p data-i18n="vipDesc">منتجات فاخرة مختارة</p></div>
+</div></section>
+
+<section><h2 data-i18n="products">🛒 منتجاتنا</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&q=80"><h3 data-i18n="p1">عسل طبيعي فاخر</h3><p data-i18n="p1d">عسل أصلي من المزرعة</p><div class="price">RM 89</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب عسل" data-i18n="order">اطلب</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&q=80"><h3 data-i18n="p2">زيت زيتون بكر</h3><p data-i18n="p2d">عصرة أولى باردة</p><div class="price">RM 65</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب زيت زيتون" data-i18n="order">اطلب</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1593904308074-e1c2f0e0a2e6?w=800&q=80"><h3 data-i18n="p3">تمور مجدول</h3><p data-i18n="p3d">تمور طازجة درجة أولى</p><div class="price">RM 55</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب تمور" data-i18n="order">اطلب</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&q=80"><h3 data-i18n="p4">سلة خضار</h3><p data-i18n="p4d">خضار طازجة كل أسبوع</p><div class="price">RM 45</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب سلة خضار" data-i18n="order">اطلب</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=800&q=80"><h3 data-i18n="p5">بيض بلدي</h3><p data-i18n="p5d">من دجاج حر</p><div class="price">RM 25</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب بيض" data-i18n="order">اطلب</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=800&q=80"><h3 data-i18n="p6">بوكس VIP هدايا</h3><p data-i18n="p6d">تشكيلة فاخرة</p><div class="price">RM 149</div><a class="order" href="https://wa.me/601160809519?text=ابي اطلب بوكس VIP" data-i18n="order">اطلب</a></div>
+</div></section>
+
+<section><div class="about"><h2 data-i18n="about">عن مزرعتنا</h2><p data-i18n="aboutDesc">نحن في VIP Treasures Farm ننتج أجود أنواع العسل والزيت والتمور والخضار في ماليزيا ونوصلها لك طازجة.</p></div></section>
+
+<section><h2 data-i18n="reviews">💬 آراء عملائنا</h2>
+<div class="review">★★★★★ "أفضل عسل في ماليزيا - أحمد"</div>
+<div class="review">★★★★★ "توصيل سريع وخضار طازجة - سارة"</div>
+</section>
+
+<section><h2 data-i18n="contact">📩 تواصل معنا</h2>
+<p>📧 vip.treasuresfarm@yahoo.com<br>📞 01160809519<br>📍 <span data-i18n="location">كوالالمبور - ماليزيا</span></p>
+<a class="btn" style="background:#25D366;color:#fff" href="https://wa.me/601160809519" data-i18n="whatsapp">تواصل واتساب</a>
+</section>
+
+<footer>© 2026 VIP Treasures Farm</footer>
+<a class="float" href="https://wa.me/601160809519">💬</a>
+
+<script>
+const langs = {
+ar:{label:"العربية",dir:"rtl",subtitle:"مزرعة كنوز - منتجات طبيعية 100% من المزرعة لباب بيتك",orderNowTop:"اطلب الآن واتساب",why:"⭐ لماذا نحن؟",natural:"طبيعي 100%",naturalDesc:"بدون إضافات",fast:"توصيل سريع",fastDesc:"كوالالمبور وكل ماليزيا",vip:"جودة VIP",vipDesc:"منتجات فاخرة مختارة",products:"🛒 منتجاتنا",p1:"عسل طبيعي فاخر",p1d:"عسل أصلي من المزرعة",p2:"زيت زيتون بكر",p2d:"عصرة أولى باردة",p3:"تمور مجدول",p3d:"تمور طازجة درجة أولى",p4:"سلة خضار",p4d:"خضار طازجة كل أسبوع",p5:"بيض بلدي",p5d:"من دجاج حر",p6:"بوكس VIP هدايا",p6d:"تشكيلة فاخرة",order:"اطلب",about:"عن مزرعتنا",aboutDesc:"نحن في VIP Treasures Farm ننتج أجود أنواع العسل والزيت والتمور والخضار في ماليزيا ونوصلها لك طازجة.",reviews:"💬 آراء عملائنا",contact:"📩 تواصل معنا",location:"كوالالمبور - ماليزيا",whatsapp:"تواصل واتساب"},
+en:{label:"English",dir:"ltr",subtitle:"Treasures Farm - 100% Natural products from farm to your door",orderNowTop:"Order Now on WhatsApp",why:"⭐ Why Us?",natural:"100% Natural",naturalDesc:"No additives",fast:"Fast Delivery",fastDesc:"Kuala Lumpur & all Malaysia",vip:"VIP Quality",vipDesc:"Premium selected products",products:"🛒 Our Products",p1:"Premium Natural Honey",p1d:"Pure honey from the farm",p2:"Extra Virgin Olive Oil",p2d:"First cold press",p3:"Medjool Dates",p3d:"Fresh premium dates",p4:"Vegetable Basket",p4d:"Fresh vegetables weekly",p5:"Free Range Eggs",p5d:"From free chickens",p6:"VIP Gift Box",p6d:"Luxury selection",order:"Order",about:"About Our Farm",aboutDesc:"At VIP Treasures Farm we produce the finest honey, oil, dates and vegetables in Malaysia and deliver them fresh to you.",reviews:"💬 Our Customers Reviews",contact:"📩 Contact Us",location:"Kuala Lumpur - Malaysia",whatsapp:"WhatsApp Us"},
+ms:{label:"Melayu",dir:"ltr",subtitle:"Ladang Khazanah - 100% Semula Jadi dari ladang ke rumah anda",orderNowTop:"Pesan Sekarang WhatsApp",why:"⭐ Kenapa Kami?",natural:"100% Semula Jadi",naturalDesc:"Tanpa bahan tambahan",fast:"Penghantaran Pantas",fastDesc:"Kuala Lumpur & seluruh Malaysia",vip:"Kualiti VIP",vipDesc:"Produk premium terpilih",products:"🛒 Produk Kami",p1:"Madu Asli Premium",p1d:"Madu asli dari ladang",p2:"Minyak Zaitun Extra Virgin",p2d:"Perahan sejuk pertama",p3:"Kurma Medjool",p3d:"Kurma segar gred pertama",p4:"Bakul Sayur",p4d:"Sayur segar setiap minggu",p5:"Telur Kampung",p5d:"Dari ayam bebas",p6:"Kotak Hadiah VIP",p6d:"Pilihan mewah",order:"Pesan",about:"Tentang Ladang Kami",aboutDesc:"Di VIP Treasures Farm kami hasilkan madu, minyak, kurma dan sayur terbaik di Malaysia dan hantar segar kepada anda.",reviews:"💬 Pendapat Pelanggan",contact:"📩 Hubungi Kami",location:"Kuala Lumpur - Malaysia",whatsapp:"WhatsApp Kami"},
+zh:{label:"中文",dir:"ltr",subtitle:"宝藏农场 - 100%天然产品，从农场到您家",orderNowTop:"立即WhatsApp下单",why:"⭐ 为什么选择我们？",natural:"100%天然",naturalDesc:"无添加",fast:"快速配送",fastDesc:"吉隆坡及全马来西亚",vip:"VIP品质",vipDesc:"精选高端产品",products:"🛒 我们的产品",p1:"优质天然蜂蜜",p1d:"农场纯正蜂蜜",p2:"特级初榨橄榄油",p2d:"第一次冷榨",p3:"迈祖尔椰枣",p3d:"一级新鲜椰枣",p4:"蔬菜篮",p4d:"每周新鲜蔬菜",p5:"散养鸡蛋",p5d:"来自散养鸡",p6:"VIP礼品盒",p6d:"豪华精选",order:"下单",about:"关于我们的农场",aboutDesc:"在VIP Treasures Farm，我们生产马来西亚最好的蜂蜜、油、椰枣和蔬菜，并新鲜送到您手中。",reviews:"💬 客户评价",contact:"📩 联系我们",location:"吉隆坡 - 马来西亚",whatsapp:"WhatsApp联系"},
+ta:{label:"தமிழ்",dir:"ltr",subtitle:"பொக்கிஷ பண்ணை - 100% இயற்கை பொருட்கள் பண்ணையிலிருந்து உங்கள் வீட்டிற்கு",orderNowTop:"WhatsApp இல் இப்போது ஆர்டர் செய்யுங்கள்",why:"⭐ ஏன் நாங்கள்?",natural:"100% இயற்கை",naturalDesc:"சேர்க்கைகள் இல்லை",fast:"விரைவான டெலிவரி",fastDesc:"கோலாலம்பூர் & மலேசியா முழுவதும்",vip:"VIP தரம்",vipDesc:"தேர்ந்தெடுக்கப்பட்ட பிரீமியம் பொருட்கள்",products:"🛒 எங்கள் பொருட்கள்",p1:"பிரீமியம் இயற்கை தேன்",p1d:"பண்ணையிலிருந்து சுத்தமான தேன்",p2:"எக்ஸ்ட்ரா விர்ஜின் ஆலிவ் எண்ணெய்",p2d:"முதல் குளிர் அழுத்தம்",p3:"மெட்ஜூல் பேரீச்சம்பழம்",p3d:"புதிய முதல் தர பேரீச்சம்பழம்",p4:"காய்கறி கூடை",p4d:"வாரந்தோறும் புதிய காய்கறிகள்",p5:"நாட்டு முட்டை",p5d:"சுதந்திர கோழிகளிலிருந்து",p6:"VIP பரிசு பெட்டி",p6d:"ஆடம்பர தேர்வு",order:"ஆர்டர்",about:"எங்கள் பண்ணை பற்றி",aboutDesc:"VIP Treasures Farm இல் மலேசியாவின் சிறந்த தேன், எண்ணெய், பேரீச்சம்பழம் மற்றும் காய்கறிகளை உற்பத்தி செய்து புதிதாக உங்களுக்கு வழங்குகிறோம்.",reviews:"💬 வாடிக்கையாளர் கருத்துகள்",contact:"📩 எங்களை தொடர்பு கொள்ளுங்கள்",location:"கோலாலம்பூர் - மலேசியா",whatsapp:"WhatsApp செய்யுங்கள்"},
+id:{label:"Indonesia",dir:"ltr",subtitle:"Peternakan Harta - 100% Alami dari peternakan ke rumah Anda",orderNowTop:"Pesan Sekarang WhatsApp",why:"⭐ Kenapa Kami?",natural:"100% Alami",naturalDesc:"Tanpa tambahan",fast:"Pengiriman Cepat",fastDesc:"Kuala Lumpur & seluruh Malaysia",vip:"Kualitas VIP",vipDesc:"Produk premium pilihan",products:"🛒 Produk Kami",p1:"Madu Alami Premium",p1d:"Madu murni dari peternakan",p2:"Minyak Zaitun Extra Virgin",p2d:"Perasan dingin pertama",p3:"Kurma Medjool",p3d:"Kurma segar kelas satu",p4:"Keranjang Sayur",p4d:"Sayur segar setiap minggu",p5:"Telur Kampung",p5d:"Dari ayam bebas",p6:"Kotak Hadiah VIP",p6d:"Pilihan mewah",order:"Pesan",about:"Tentang Peternakan Kami",aboutDesc:"Di VIP Treasures Farm kami menghasilkan madu, minyak, kurma dan sayur terbaik di Malaysia dan mengirimkannya segar untuk Anda.",reviews:"💬 Ulasan Pelanggan",contact:"📩 Hubungi Kami",location:"Kuala Lumpur - Malaysia",whatsapp:"WhatsApp Kami"},
+ur:{label:"اردو",dir:"rtl",subtitle:"خزانہ فارم - 100% قدرتی مصنوعات فارم سے آپ کے دروازے تک",orderNowTop:"ابھی واٹس ایپ پر آرڈر کریں",why:"⭐ ہم کیوں؟",natural:"100% قدرتی",naturalDesc:"بغیر ملاوٹ",fast:"تیز ڈیلیوری",fastDesc:"کوالالمپور اور پورا ملائیشیا",vip:"VIP معیار",vipDesc:"منتخب پریمیم مصنوعات",products:"🛒 ہماری مصنوعات",p1:"پریمیم قدرتی شہد",p1d:"فارم کا خالص شہد",p2:"ایکسٹرا ورجن زیتون کا تیل",p2d:"پہلی ٹھنڈی پریس",p3:"مجھول کھجور",p3d:"تازہ فرسٹ کلاس کھجور",p4:"سبزیوں کی ٹوکری",p4d:"ہر ہفتے تازہ سبزیاں",p5:"دیسی انڈے",p5d:"آزاد مرغیوں سے",p6:"VIP گفٹ باکس",p6d:"عمدہ انتخاب",order:"آرڈر",about:"ہمارے فارم کے بارے میں",aboutDesc:"VIP Treasures Farm میں ہم ملائیشیا کا بہترین شہد، تیل، کھجور اور سبزیاں تیار کرتے ہیں اور آپ کو تازہ پہنچاتے ہیں۔",reviews:"💬 گاہکوں کی رائے",contact:"📩 ہم سے رابطہ کریں",location:"کوالالمپور - ملائیشیا",whatsapp:"واٹس ایپ کریں"},
+bn:{label:"বাংলা",dir:"ltr",subtitle:"ট্রেজার্স ফার্ম - ১০০% প্রাকৃতিক পণ্য খামার থেকে আপনার দোরগোড়ায়",orderNowTop:"এখনই WhatsApp এ অর্ডার করুন",why:"⭐ কেন আমরা?",natural:"১০০% প্রাকৃতিক",naturalDesc:"কোনো সংযোজন নেই",fast:"দ্রুত ডেলিভারি",fastDesc:"কুয়ালালামপুর ও সারা মালয়েশিয়া",vip:"VIP মান",vipDesc:"বাছাই করা প্রিমিয়াম পণ্য",products:"🛒 আমাদের পণ্য",p1:"প্রিমিয়াম প্রাকৃতিক মধু",p1d:"খামারের খাঁটি মধু",p2:"এক্সট্রা ভার্জিন অলিভ অয়েল",p2d:"প্রথম ঠান্ডা প্রেস",p3:"মেজদুল খেজুর",p3d:"তাজা প্রথম শ্রেণীর খেজুর",p4:"সবজির ঝুড়ি",p4d:"প্রতি সপ্তাহে তাজা সবজি",p5:"দেশি ডিম",p5d:"মুক্ত মুরগি থেকে",p6:"VIP উপহার বাক্স",p6d:"বিলাসবহুল নির্বাচন",order:"অর্ডার",about:"আমাদের খামার সম্পর্কে",aboutDesc:"VIP Treasures Farm এ আমরা মালয়েশিয়ার সেরা মধু, তেল, খেজুর এবং সবজি উৎপাদন করি এবং তাজা আপনার কাছে পৌঁছে দিই।",reviews:"💬 গ্রাহকদের মতামত",contact:"📩 আমাদের সাথে যোগাযোগ করুন",location:"কুয়ালালামপুর - মালয়েশিয়া",whatsapp:"WhatsApp করুন"},
+fr:{label:"Français",dir:"ltr",subtitle:"Ferme Trésors - 100% Naturel de la ferme à votre porte",orderNowTop:"Commander sur WhatsApp",why:"⭐ Pourquoi Nous?",natural:"100% Naturel",naturalDesc:"Sans additifs",fast:"Livraison Rapide",fastDesc:"Kuala Lumpur & toute la Malaisie",vip:"Qualité VIP",vipDesc:"Produits premium sélectionnés",products:"🛒 Nos Produits",p1:"Miel Naturel Premium",p1d:"Miel pur de la ferme",p2:"Huile d'Olive Extra Vierge",p2d:"Première pression à froid",p3:"Dattes Medjool",p3d:"Dattes fraîches de première qualité",p4:"Panier de Légumes",p4d:"Légumes frais chaque semaine",p5:"Oeufs Fermiers",p5d:"De poules en liberté",p6:"Coffret Cadeau VIP",p6d:"Sélection de luxe",order:"Commander",about:"À Propos de Notre Ferme",aboutDesc:"Chez VIP Treasures Farm, nous produisons le meilleur miel, huile, dattes et légumes de Malaisie et nous vous les livrons frais.",reviews:"💬 Avis Clients",contact:"📩 Contactez-Nous",location:"Kuala Lumpur - Malaisie",whatsapp:"WhatsApp Nous"},
+es:{label:"Español",dir:"ltr",subtitle:"Granja Tesoros - 100% Natural de la granja a tu puerta",orderNowTop:"Pedir por WhatsApp",why:"⭐ ¿Por Qué Nosotros?",natural:"100% Natural",naturalDesc:"Sin aditivos",fast:"Entrega Rápida",fastDesc:"Kuala Lumpur y toda Malasia",vip:"Calidad VIP",vipDesc:"Productos premium seleccionados",products:"🛒 Nuestros Productos",p1:"Miel Natural Premium",p1d:"Miel pura de la granja",p2:"Aceite de Oliva Extra Virgen",p2d:"Primera prensada en frío",p3:"Dátiles Medjool",p3d:"Dátiles frescos de primera",p4:"Cesta de Verduras",p4d:"Verduras frescas cada semana",p5:"Huevos Camperos",p5d:"De gallinas libres",p6:"Caja Regalo VIP",p6d:"Selección de lujo",order:"Pedir",about:"Sobre Nuestra Granja",aboutDesc:"En VIP Treasures Farm producimos la mejor miel, aceite, dátiles y verduras de Malasia y te los entregamos frescos.",reviews:"💬 Opiniones de Clientes",contact:"📩 Contáctanos",location:"Kuala Lumpur - Malasia",whatsapp:"Escríbenos por WhatsApp"},
+tr:{label:"Türkçe",dir:"ltr",subtitle:"Hazinem Çiftliği - %100 Doğal ürünler çiftlikten kapınıza",orderNowTop:"WhatsApp ile Şimdi Sipariş Ver",why:"⭐ Neden Biz?",natural:"%100 Doğal",naturalDesc:"Katkısız",fast:"Hızlı Teslimat",fastDesc:"Kuala Lumpur ve tüm Malezya",vip:"VIP Kalite",vipDesc:"Seçkin premium ürünler",products:"🛒 Ürünlerimiz",p1:"Premium Doğal Bal",p1d:"Çiftlikten saf bal",p2:"Sızma Zeytinyağı",p2d:"İlk soğuk sıkım",p3:"Medjool Hurma",p3d:"Taze birinci sınıf hurma",p4:"Sebze Sepeti",p4d:"Her hafta taze sebze",p5:"Köy Yumurtası",p5d:"Serbest tavuklardan",p6:"VIP Hediye Kutusu",p6d:"Lüks seçim",order:"Sipariş",about:"Çiftliğimiz Hakkında",aboutDesc:"VIP Treasures Farm'da Malezya'nın en iyi bal, yağ, hurma ve sebzelerini üretiyor ve size taze ulaştırıyoruz.",reviews:"💬 Müşteri Yorumları",contact:"📩 Bize Ulaşın",location:"Kuala Lumpur - Malezya",whatsapp:"WhatsApp Yazın"}
+};
+let current='ar';
+const bar=document.getElementById('langbar');
+Object.keys(langs).forEach(k=>{
+  const b=document.createElement('button');
+  b.textContent=langs[k].label;
+  b.onclick=()=>setLang(k);
+  bar.appendChild(b);
+});
+function setLang(k){
+  current=k;
+  const d=langs[k];
+  document.documentElement.lang=k;
+  document.documentElement.dir=d.dir;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key=el.getAttribute('data-i18n');
+    if(d[key]) el.textContent=d[key];
+  });
+  [...bar.children].forEach((b,i)=>{ b.class-List.toggle('active', Object.keys(langs)[i]===k); });
+}
+setLang('ar');
+</script>
+</body>
+</html>
